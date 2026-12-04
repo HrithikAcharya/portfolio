@@ -3,7 +3,7 @@ export const profile = {
   role: 'Software Engineer — QA, Full-Stack & Cloud',
   location: 'Tallahassee, FL',
   status: 'Open to work',
-  resumeUrl: 'https://drive.google.com/file/d/1jD_yEkQNHogKmTxtT4Ioba1eR2jvMu-b/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/1fQF3TNiyYJ6t2mjCs_-8IAzdW_GUdmwu/view?usp=sharing',
   email: 'hrithikacharya2001@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hrithik-acharya-208660149/',
   github: 'https://github.com/HrithikAcharya',
