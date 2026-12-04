@@ -51,7 +51,7 @@ export const timeline = [
     points: ['Bangalore, India.'],
   },
   {
-    type: 'Experience',
+    type: 'Recent Experience',
     title: 'Application Development and Design Intern',
     org: 'Information Technology Services, Florida State University',
     period: 'Jan 2026 – Dec 2026',
