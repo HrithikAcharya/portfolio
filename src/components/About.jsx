@@ -9,7 +9,7 @@ const totalSkills = skillGroups.reduce((sum, g) => sum + g.items.length, 0);
 const stats = [
   { value: projects.length, suffix: '', label: 'Projects shipped' },
   { value: totalSkills, suffix: '', label: 'Technologies' },
-  { value: 1, suffix: '', label: 'Internship' },
+  { value: 6, suffix: '+', label: 'Internships' },
 ];
 
 const About = () => {
