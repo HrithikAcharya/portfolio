@@ -39,8 +39,9 @@ const Experience = () => {
                 <p className="font-mono text-xs text-ink-soft mb-3 tracking-wide">{item.org}</p>
                 <ul className="space-y-1.5">
                   {item.points.map((point) => (
-                    <li key={point} className="text-sm sm:text-base text-ink-soft leading-relaxed font-light text-justify hyphens-auto">
-                      {point}
+                    <li key={point} className="flex gap-2 text-sm sm:text-base text-ink-soft leading-relaxed font-light text-justify hyphens-auto">
+                      <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-accent/60" aria-hidden="true" />
+                      <span>{point}</span>
                     </li>
                   ))}
                 </ul>
