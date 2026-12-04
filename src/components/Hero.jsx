@@ -66,7 +66,7 @@ const Hero = () => {
           </p>
 
           <p className="animate-rise text-white/65 text-base sm:text-lg leading-relaxed max-w-xl mb-8 sm:mb-9 font-light text-justify hyphens-auto" style={{ animationDelay: '250ms' }}>
-            An Information Technology graduate student at Florida State University who builds
+            MS in Information Technology Graduate at Florida State University who builds
             software end to end — and cares just as much that it holds up. My work runs from
             full-stack web apps to applied AI, paired with the testing rigor that keeps it reliable.
           </p>
