@@ -10,7 +10,7 @@ export const profile = {
 };
 
 export const aboutText =
-  "I'm a software engineer and Information Technology graduate student at Florida State University, drawn to work that sits where careful building meets careful testing. Most recently I designed a production-grade Retrieval-Augmented Generation system — one that grounds every answer in its sources, scores its own responses with local quality metrics, and is backed by property-based tests — on a foundation of QA, Python, and full-stack development. The details I enjoy are the ones that keep software trustworthy: adaptive retrieval, sensible rate limiting, and thorough test coverage. I'm now looking for a team that treats shipping thoughtfully and verifying rigorously as two halves of the same craft.";
+  "I'm a software engineer and MS in Information Technology Graduate at Florida State University, drawn to work that sits where careful building meets careful testing. Most recently I designed a production-grade Retrieval-Augmented Generation system — one that grounds every answer in its sources, scores its own responses with local quality metrics, and is backed by property-based tests — on a foundation of QA, Python, and full-stack development. The details I enjoy are the ones that keep software trustworthy: adaptive retrieval, sensible rate limiting, and thorough test coverage. I'm now looking for a team that treats shipping thoughtfully and verifying rigorously as two halves of the same craft.";
 
 export const skillGroups = [
   {
@@ -35,46 +35,33 @@ export const skillGroups = [
   },
 ];
 
-// NOTE: company names and dates below are placeholders — replace with the
-// real employer and timeframe for each role before publishing.
 export const timeline = [
   {
     type: 'Education',
-    title: "Master's in Information Technology",
+    title: "MS in Information Technology",
     org: 'Florida State University',
-    period: 'In progress',
-    points: ['Coursework centered on cloud computing and scalable systems design.'],
+    period: 'Jan 2025 – Dec 2026',
+    points: ['Tallahassee, Florida.'],
   },
   {
-    type: 'Training',
-    title: 'Programming & QA Training',
-    org: 'QSpiders',
-    period: 'Add dates',
-    points: ['Hands-on training in core programming, manual/automated testing, and QA fundamentals.'],
+    type: 'Education',
+    title: 'BE, Electronics and Communication Engineering',
+    org: 'Don Bosco Institute of Technology',
+    period: '2018 – 2022',
+    points: ['Bangalore, India.'],
   },
   {
     type: 'Experience',
-    title: 'Software Testing Intern',
-    org: 'Add company name',
-    period: 'Add dates',
+    title: 'Application Development and Design Intern',
+    org: 'Information Technology Services, Florida State University',
+    period: 'Jan 2026 – Dec 2026',
     points: [
-      'Executed manual and automated test cases to validate functionality across web applications.',
-      'Logged and tracked defects, working with developers to verify fixes before release.',
+      'Built front-end features for FEAS+, FSU\'s faculty information system for Promotion & Tenure and Quality Enhancement Reviews.',
+      'Redesigned UI navigation and page flows so faculty can find previously hidden features more easily.',
+      'Debugged UI issues in a large existing codebase, wrote test cases, and verified fixes with the development team.',
+      'Researched ADA accessibility standards and assessed the platform against them, laying the groundwork for an ADA-compliant release.',
+      'Wrote user documentation and navigation guides that help faculty and delegates reach previously hidden features.',
     ],
-  },
-  {
-    type: 'Experience',
-    title: 'Python & Web Development Intern',
-    org: 'Add company name',
-    period: 'Add dates',
-    points: ['Built and maintained internal web tools end-to-end, from data handling to UI.'],
-  },
-  {
-    type: 'Experience',
-    title: 'Machine Learning Intern — Image Data Analysis',
-    org: 'Add company name',
-    period: 'Add dates',
-    points: ['Applied object-detection models to image datasets for autonomous-vehicle use cases.'],
   },
 ];
 
