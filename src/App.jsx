@@ -16,7 +16,7 @@ const App = () => {
       <Marquee
         tone="dark"
         speed={34}
-        items={['Software Engineer', 'QA & Testing', 'Full-Stack', 'Cloud Computing', 'Machine Learning']}
+        items={['Software Engineer', 'QA & Testing', 'Full-Stack', 'Cloud Computing', 'AI','ML', 'Data Analysis']}
       />
       <About />
       <Skills />
