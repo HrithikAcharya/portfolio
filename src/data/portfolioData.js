@@ -10,7 +10,7 @@ export const profile = {
 };
 
 export const aboutText =
-  "I'm a software engineer and MS in Information Technology graduate at Florida State University (graduating December 2026), currently working as an Application Development and Design Intern at FSU Information Technology Services. There I build front-end features for FEAS+, FSU's faculty information system, redesign UI navigation for better discoverability, and research ADA accessibility standards to guide a compliant release. My background spans full-stack development, QA, and AI/ML — from Spring Boot APIs and automated test suites to fine-tuning transformer models and building RAG systems. I care about the details that keep software trustworthy: clean interfaces, thorough test coverage, and code that's easy to maintain. I'm looking for a team that treats building thoughtfully and verifying rigorously as two halves of the same craft.";
+  "I'm a Software Engineer and MS in Information Technology graduate at Florida State University, Formerly worked as an Application Development and Design Intern at FSU Information Technology Services. There I built front-end features for FEAS+, FSU's faculty information system, redesign UI navigation for better discoverability, and research ADA accessibility standards to guide a compliant release. My background spans full-stack development, QA, and AI/ML — from Spring Boot APIs and automated test suites to fine-tuning transformer models and building RAG systems. I care about the details that keep software trustworthy: clean interfaces, thorough test coverage, and code that's easy to maintain. I'm looking for a team that treats building thoughtfully and verifying rigorously as two halves of the same craft.";
 
 export const skillGroups = [
   {
