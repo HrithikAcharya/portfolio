@@ -39,16 +39,16 @@ export const timeline = [
   {
     type: 'Education',
     title: "MS in Information Technology",
-    org: 'Florida State University, Tallahassee, Florida',
+    org: 'Florida State University',
     period: 'Jan 2025 – Dec 2026',
-    points:[],
+    points:['Tallahassee, Florida'],
   },
   {
     type: 'Education',
     title: 'BE, Electronics and Communication Engineering',
-    org: 'Don Bosco Institute of Technology, Bangalore, India',
+    org: 'Don Bosco Institute of Technology',
     period: '2018 – 2022',
-    points:[],
+    points:['Bangalore, India'],
   },
   {
     type: 'Recent Experience',
