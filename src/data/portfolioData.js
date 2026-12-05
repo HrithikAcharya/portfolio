@@ -39,21 +39,21 @@ export const timeline = [
   {
     type: 'Education',
     title: "MS in Information Technology",
-    org: 'Florida State University',
+    org: 'Florida State University, Tallahassee, Florida',
     period: 'Jan 2025 – Dec 2026',
-    points:['Tallahassee, Florida'],
+    points:[],
   },
   {
     type: 'Education',
     title: 'BE, Electronics and Communication Engineering',
-    org: 'Don Bosco Institute of Technology',
+    org: 'Don Bosco Institute of Technology, Bangalore, India',
     period: '2018 – 2022',
-    points:['Bangalore, India'],
+    points:[],
   },
   {
     type: 'Experience',
     title: 'Application Development and Design Intern',
-    org: 'Information Technology Services, Florida State University',
+    org: 'Information Technology Services, Florida State University, Tallahassee, Florida',
     period: 'Jan 2026 – Dec 2026',
     points: [
       'Built front-end features for FEAS+, FSU\'s faculty information system for Promotion & Tenure and Quality Enhancement Reviews.',
